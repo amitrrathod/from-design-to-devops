@@ -1,0 +1,394 @@
+# 90-Day Kubernetes Job Strategy
+A Practical Roadmap to Impress Hiring Managers
+
+This roadmap is designed to transform a learner into a hireable Kubernetes professional in 90 days by combining certification, hands-on infrastructure, public proof of work, networking, and consistent job applications.
+
+The key idea is simple: hiring managers trust visible work and proof of capability more than certificates alone.
+
+---
+
+# Phase 1 – Foundations and Certification
+Timeline: Day 1 to Day 30  
+### Goal: Build Kubernetes fundamentals and prepare for the CKA certification.
+
+## Objective
+Become capable of installing, operating, and troubleshooting Kubernetes clusters while preparing for the Certified Kubernetes Administrator exam.
+
+## Study Resources
+- KodeKloud Kubernetes Learning Path
+- Killer.sh or KillerCoda practice labs
+- Book: Acing the CKA Exam by Chad Crowell
+
+Recommended Study Approach
+
+Concept → Lab → Break → Fix → Document
+
+Never study Kubernetes without hands-on practice.
+
+---
+
+## Build a Kubernetes Homelab
+
+The homelab is the most important part of this phase. Instead of only watching tutorials, you must build real infrastructure.
+
+Basic structure
+
+- Local machine or laptop
+- Virtual machines
+- Kubernetes cluster using kubeadm or k3s
+- Cluster components
+  - Control plane
+  - Worker nodes
+  - Networking plugin
+  - Storage
+
+---
+
+## Install Core Kubernetes Tools
+
+Your cluster should include
+
+- NGINX Ingress Controller
+- Helm package manager
+- Prometheus monitoring
+- Grafana dashboards
+- Persistent volumes
+- RBAC configuration
+
+---
+
+## Key Kubernetes Skills to Practice
+
+- Pod creation and debugging
+- Deployments and scaling
+- Services and networking
+- Persistent storage
+- RBAC permissions
+- etcd backup and restore
+- Cluster troubleshooting
+
+Practice until Kubernetes commands feel natural.
+
+---
+
+## Documentation (Very Important)
+
+Every lab must be documented on GitHub.
+
+Example repository structure
+
+kubernetes-homelab
+
+- architecture-diagram.png
+- cluster-installation.md
+- networking-setup.md
+- storage-config.md
+- monitoring-stack.md
+- troubleshooting.md
+
+Each document should contain
+
+- commands used
+- screenshots
+- explanations
+- lessons learned
+
+---
+
+## Expected Output of Phase 1
+
+By Day 30 you should have
+
+- A working Kubernetes cluster
+- Hands-on operational experience
+- GitHub documentation
+- Prepared for the CKA exam
+
+---
+
+# Phase 2 – Professional Positioning
+Timeline: Day 31 to Day 60  
+Goal: Transform from student to professional candidate.
+
+Hiring managers must see evidence of capability, not just learning.
+
+---
+
+## Optimize LinkedIn Profile
+
+Avoid beginner language.
+
+Incorrect positioning
+
+Aspiring DevOps Engineer  
+Learning Kubernetes
+
+Professional positioning
+
+Kubernetes Administrator | Container Infrastructure | DevOps
+
+Recruiters search for roles, not aspirations.
+
+---
+
+## Example LinkedIn About Section
+
+Kubernetes Administrator focused on container infrastructure, cluster operations, and cloud-native environments.
+
+Hands-on experience deploying Kubernetes clusters, managing container workloads, and implementing monitoring solutions using Prometheus and Grafana.
+
+Currently building production-style Kubernetes environments with CI/CD pipelines, scalable deployments, and infrastructure automation.
+
+---
+
+# Build a DevOps Proof Portfolio
+
+Hiring managers trust projects more than certificates.
+
+Create three strong infrastructure projects.
+
+---
+
+## Project 1 – Kubernetes Homelab
+
+Goal: Demonstrate ability to deploy and manage a cluster.
+
+Cluster components
+
+- Control plane
+- Worker node
+- NGINX ingress
+- Helm
+- Prometheus
+- Grafana
+
+Deliverables
+
+- GitHub repository
+- Cluster architecture explanation
+- Setup documentation
+- Troubleshooting examples
+
+---
+
+## Project 2 – CI/CD Pipeline
+
+Goal: Demonstrate automation and deployment skills.
+
+Pipeline flow
+
+GitHub repository → Docker image build → Container registry → Kubernetes deployment
+
+Tools used
+
+- GitHub
+- Docker
+- Kubernetes
+- Helm
+
+Deliverables
+
+Repository: ci-cd-kubernetes-pipeline
+
+- Dockerfile
+- GitHub Actions workflow
+- Kubernetes deployment YAML
+- Documentation
+
+---
+
+## Project 3 – Production Simulation
+
+Goal: Simulate real company infrastructure.
+
+Example stack
+
+- Application
+- Kubernetes deployment
+- Ingress controller
+- Monitoring stack
+  - Prometheus
+  - Grafana
+  - Alert Manager
+
+Additional features
+
+- Horizontal pod autoscaling
+- Persistent volumes
+- Logging stack
+- Cluster monitoring
+
+---
+
+# GitHub Portfolio Strategy
+
+Recruiters often check GitHub before reading resumes.
+
+Recommended repositories
+
+- kubernetes-homelab
+- kubernetes-monitoring-stack
+- ci-cd-kubernetes-pipeline
+- kubernetes-troubleshooting-guide
+
+Each repository should contain
+
+- README file
+- Architecture diagram
+- Installation guide
+- Commands used
+- Screenshots
+- Lessons learned
+
+A strong README alone can impress hiring managers.
+
+---
+
+# Resume Strategy (PAR Method)
+
+Use the Problem Action Result framework.
+
+Example
+
+Problem  
+Manual deployment process for containerized application.
+
+Action  
+Implemented CI/CD pipeline using GitHub Actions, Docker containers, and Kubernetes deployments.
+
+Result  
+Reduced deployment time from 20 minutes to 3 minutes and enabled automated releases.
+
+Focus on results and impact instead of responsibilities.
+
+---
+
+# Networking Strategy
+
+Connect with 10 professionals daily.
+
+Target people
+
+- DevOps engineers
+- Kubernetes administrators
+- Technical recruiters
+- Engineering managers
+
+Example connection message
+
+Hi [Name],
+
+I am a Kubernetes Administrator working on container infrastructure and cloud-native systems.
+
+I admire the work your team is doing in this space and would love to connect and follow your insights.
+
+Consistency matters more than volume.
+
+---
+
+# Phase 3 – Interviews and Job Offers
+Timeline: Day 61 to Day 90  
+Goal: Secure interviews and receive job offers.
+
+---
+
+## Job Application Strategy
+
+Apply to 15 to 20 roles daily.
+
+Platforms
+
+- LinkedIn
+- Naukri
+- Indeed
+- Foundit
+
+Track every application.
+
+Example tracker
+
+Company | Role | Applied Date | Status | Follow-up
+
+Follow up after five to seven days.
+
+---
+
+## Technical Interview Preparation
+
+Focus on real Kubernetes operational problems.
+
+Common interview topics
+
+- Pod lifecycle
+- Cluster troubleshooting
+- Networking services
+- Storage classes
+- RBAC permissions
+- etcd backup and restore
+- Scaling deployments
+
+Practice every scenario in your homelab.
+
+---
+
+## Post Interview Follow Up
+
+Always send a thank-you email.
+
+Example
+
+Subject: Thank You for the Interview Opportunity
+
+Dear [Interviewer Name],
+
+Thank you for taking the time to discuss the Kubernetes Administrator role with me.
+
+I enjoyed learning more about your team’s infrastructure and challenges.
+
+Our discussion strengthened my interest in contributing my Kubernetes and DevOps skills to your organization.
+
+Best regards  
+[Your Name]
+
+---
+
+# Daily Execution Routine
+
+- 2 hours Kubernetes learning
+- 2 hours hands-on lab work
+- 1 hour GitHub documentation
+- 30 minutes LinkedIn content
+- 30 minutes networking
+
+Consistency compounds results.
+
+---
+
+# Final Rule
+
+You are not transitioning into DevOps.
+
+You are operating Kubernetes infrastructure and documenting it publicly.
+
+Hiring managers should see
+
+- Real clusters
+- Real deployments
+- Real troubleshooting
+- Real documentation
+
+This converts learning into credibility.
+
+---
+
+# Expected Outcome After 90 Days
+
+- CKA certification
+- Kubernetes homelab
+- DevOps portfolio projects
+- GitHub infrastructure documentation
+- Optimized LinkedIn profile
+- Active recruiter network
+- Interview readiness
+
+At this stage you are positioned as a Kubernetes professional, not a beginner.

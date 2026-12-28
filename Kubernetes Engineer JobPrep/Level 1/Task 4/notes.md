@@ -85,7 +85,3 @@ spec:
 ```k describe pod httpd-pod``` check the properties.
 
 Complete!
-
-
-
-
